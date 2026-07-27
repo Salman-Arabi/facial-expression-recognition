@@ -32,3 +32,9 @@ data/
 # OS junk
 .DS_Store
 Thumbs.db
+
+# Codegraph index cache
+/.codegraph/
+
+# Graphify output
+graphify-out/
