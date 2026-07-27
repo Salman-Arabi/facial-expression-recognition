@@ -3,7 +3,7 @@ import os
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MODEL_PATH = os.path.join(PROJECT_ROOT, "models", "emotiefflib_mobilenet_7.tflite")
 FACE_MODEL_PATH = os.path.join(PROJECT_ROOT, "models",
-                               "face_detection_short_range.tflite")
+                               "blaze_face_short_range.tflite")
 
 IMG_SIZE = (224, 224)
 
