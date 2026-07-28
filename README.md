@@ -239,7 +239,7 @@ probabilities)│  neutral │  W₅₅  │  ← influenced by raw neutral scor
 
 **Training data:**
 - **560 FER2013 images** (80 per emotion) — gray, 48×48, low quality, but lots of them
-- **Your Pinterest images** augmented to 60 samples — high-quality real faces, specifically for the confusing emotions
+- **Curated online images** augmented to 60 samples — high-quality real faces, specifically for the confusing emotions
 
 **Training process:** Mini-batch gradient descent with L2 regularization, 500 epochs, minimizing cross-entropy loss.
 
